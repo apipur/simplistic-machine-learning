@@ -1,0 +1,36 @@
+{
+  "name": "simplistic-machine-learning",
+  "version": "1.0.0",
+  "description": "An educational platform for learning machine learning concepts in a simple and accessible way",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o",
+    "dev": "npx live-server --port=8080",
+    "test": "echo \"No tests specified yet\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apipur/simplistic-machine-learning.git"
+  },
+  "keywords": [
+    "machine-learning",
+    "education",
+    "ai",
+    "deep-learning",
+    "tutorial",
+    "learning-platform"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

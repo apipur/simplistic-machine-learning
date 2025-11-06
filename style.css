@@ -1,84 +1,130 @@
-html, body{
-  min-height: 100vh;
+/**
+ * Landing Page Styles
+ * Simplistic Machine Learning - Educational Platform
+ */
+
+/* CSS Custom Properties (Variables) */
+:root {
+  --color-primary: #eee;
+  --color-white: #fff;
+  --color-button-border: white;
+  --font-family-primary: sans-serif;
+  --font-family-title: "Arial Black", Gadget, sans-serif;
+  --spacing-unit: 1rem;
+  --logo-width: 180px;
+  --logo-height: 60px;
+  --button-width: 200px;
+  --border-radius-button: 25px;
 }
+
+/* Base Styles */
+html,
 body {
-    font-family: sans-serif;
-    background-image: url('./img/background.gif');
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
-    background-position: center center;
-    background-attachment: fixed;
-    background-size: cover;
-    height: 100%;
-  }
-  .nav {
-    padding: 2%;
-    color: #eee;
-  }
-  .logo {
-    font-size: 1.5em;
-    display: inline;
-    font-weight: bold;
-  }
-  #logo{
-    width: 180px;
-    height: 60px;
-  }
-  .nav ul {
-    list-style: none;
-    float: right;
-    font-size: 0.8em;
-    margin: 0;
-    text-transform: uppercase;
-    margin-top: 5px;
-  }
-  .nav ul li {
-    display: inline;
-    padding: 0 30px;
-    letter-spacing: 1px;
-  }
-  
-  .hero {
-    display: flex;
-    justify-content: center;
-    align-content: center;
-    align-items: center;
-    padding: 100px 0;
-    flex-wrap: wrap;
-  }
-
-  .title {
-    font-size: 3em;
-    text-align: center;
-    font-family: "Arial Black", Gadget, sans-serif;
-    width: 100%;
-    color: #eee;
-    font-weight: bold;
-  }
-  
-  
-
-
-  .button  {
-    background:  transparent;
-    padding: 10px 10px;
-    border-radius: 25px;
-    height:  38px;
-    line-height:  40px;
-    border:  3px solid white;
-    display:  inline-block;
-    float:  none;
-    text-align:  center;
-    width:  200px;
-    font-size:  25px;
-    color:  #fff;
-    cursor: pointer;
-    margin-top: 5%;
-    text-decoration: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
 }
 
-  .button:hover  {
-    color:  #fff;
-    background:  rgba(255, 255, 255, 0.2);
+body {
+  font-family: var(--font-family-primary);
+  background-image: url('./img/background.gif');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: cover;
+  height: 100%;
+}
+
+/* Navigation Styles */
+.nav {
+  padding: 2%;
+  color: var(--color-primary);
+}
+
+.logo {
+  font-size: 1.5em;
+  display: inline;
+  font-weight: bold;
+}
+
+#logo {
+  width: var(--logo-width);
+  height: var(--logo-height);
+}
+
+.nav ul {
+  list-style: none;
+  float: right;
+  font-size: 0.8em;
+  margin: 0;
+  margin-top: 5px;
+  text-transform: uppercase;
+}
+
+.nav ul li {
+  display: inline;
+  padding: 0 30px;
+  letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  padding: 100px 0;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 3em;
+  text-align: center;
+  font-family: var(--font-family-title);
+  width: 100%;
+  color: var(--color-primary);
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Button Styles */
+.button {
+  background: transparent;
+  padding: 10px;
+  border-radius: var(--border-radius-button);
+  height: 38px;
+  line-height: 40px;
+  border: 3px solid var(--color-button-border);
+  display: inline-block;
+  text-align: center;
+  width: var(--button-width);
+  font-size: 25px;
+  color: var(--color-white);
+  cursor: pointer;
+  margin-top: 5%;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  color: var(--color-white);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2em;
+  }
+
+  .button {
+    font-size: 20px;
+    width: 180px;
+  }
+
+  #logo {
+    width: 144px;
+    height: 48px;
+  }
 }
   

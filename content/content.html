@@ -1,35 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="An educational platform for learning machine learning concepts">
 
     <title>Simplistic Machine Learning</title>
 
-    <!-- Bootstrap CSS CDN -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css" integrity="sha384-9gVQ4dYFwwWSjIDZnLEWnxCjeSWFphJiwGPXr1jddIhOegiu1FwO5qRGvFXOdJZ4" crossorigin="anonymous">
+    <!-- Bootstrap CSS CDN - Latest Version 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
     <!-- Our Custom CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Font Awesome JS -->
-    <script defer src="https://use.fontawesome.com/releases/v5.0.13/js/solid.js" integrity="sha384-tzzSw1/Vo+0N5UhStP3bvwWPq+uvzCMfrN1fEFe+xBmv1C/AtVX5K0uZtmcHitFZ" crossorigin="anonymous"></script>
-    <script defer src="https://use.fontawesome.com/releases/v5.0.13/js/fontawesome.js" integrity="sha384-6OIrr52G08NpOFSZdxxz1xdNSndlD4vdcf/q2myIUVO0VsqaGHJsB0RaBE01VTOY" crossorigin="anonymous"></script>
+    <!-- Font Awesome - Latest Version 6.5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 
 <body>
     <div class="wrapper">
         <!-- Sidebar  -->
-        <nav id="sidebar">
+        <nav id="sidebar" aria-label="Main navigation">
             <div class="sidebar-header">
-                <center><a href="../index.html"><img src="../img/logo.png" alt="logo" id="logo"></a></center>
+                <div class="text-center"><a href="../index.html"><img src="../img/logo.png" alt="Simplistic Machine Learning Logo" id="logo"></a></div>
             </div>
 
             <ul class="list-unstyled components" id="sideMenu">
                 <li>
-                    <a href="#introSubmenu" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle">Introduction</a>
-                    <ul class="collapse list-unstyled" id="introSubmenu" data-parent="#sideMenu">
+                    <a href="#introSubmenu" data-bs-toggle="collapse" aria-expanded="false" class="dropdown-toggle" role="button" aria-controls="introSubmenu">Introduction</a>
+                    <ul class="collapse list-unstyled" id="introSubmenu" data-bs-parent="#sideMenu">
                         <li>
                             <a href="#/data/10_prologue">Everything is intelligent!</a>
                         </li>
@@ -60,8 +60,8 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#lectureSubmenu" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle">Lecture</a>
-                    <ul class="collapse list-unstyled" id="lectureSubmenu" data-parent="#sideMenu">
+                    <a href="#lectureSubmenu" data-bs-toggle="collapse" aria-expanded="false" class="dropdown-toggle" role="button" aria-controls="lectureSubmenu">Lecture</a>
+                    <ul class="collapse list-unstyled" id="lectureSubmenu" data-bs-parent="#sideMenu">
                         <li>
                             <a href="#/data/21_linear_regression">Linear Regression</a>
                         </li>
@@ -86,8 +86,8 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#practiceSubmenu" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle">Practice</a>
-                    <ul class="collapse list-unstyled" id="practiceSubmenu" data-parent="#sideMenu">
+                    <a href="#practiceSubmenu" data-bs-toggle="collapse" aria-expanded="false" class="dropdown-toggle" role="button" aria-controls="practiceSubmenu">Practice</a>
+                    <ul class="collapse list-unstyled" id="practiceSubmenu" data-bs-parent="#sideMenu">
                         <li>
                             <a href="#/data/31_linear_regression(python)">Linear Regression (Python)</a>
                         </li>
@@ -112,67 +112,76 @@
         <div id="content">
             <nav class="navbar navbar-expand-lg navbar-light bg-light">
                 <div class="container-fluid">
-                    <button type="button" id="sidebarCollapse" class="btn btn-info">
+                    <button type="button" id="sidebarCollapse" class="btn btn-info" aria-label="Toggle sidebar menu">
                         <i class="fas fa-align-left"></i>
                         <span>Menu</span>
                     </button>
                 </div>
             </nav>
-            <div id="content-data"></div>
+            <main id="content-data" role="main"></main>
         </div>
         </div>
-        <button onclick="scrollToTop(500)" id="goTop" title="Go to top">&#8593;</button>
+        <button id="goTop" title="Go to top" aria-label="Scroll to top">&#8593;</button>
         <footer class="footer">
             <div class="container">
                 <p>&copy; Simplistic Machine Learning</p>
             </div>
         </footer>
-      
-    <!-- jQuery CDN - Slim version (=without AJAX) -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <!-- Popper.JS -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js" integrity="sha384-cs/chFZiN24E4KMATLdqdvsezGxaGsi4hLGOzlXwp5UZB1LY//20VyM2taTB4QvJ" crossorigin="anonymous"></script>
-    <!-- Bootstrap JS -->
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js" integrity="sha384-uefMccjFJAIv6A+rW+L4AHf99KvxDjWSu1z9VI8SKNVmz4sk7buKt/6v9KI65qnm" crossorigin="anonymous"></script>
 
-    <script type="text/javascript">
-        $(document).ready(function () {
-            $('#sidebarCollapse').on('click', function () {
-                $('#sidebar').toggleClass('active');
-                $('.footer').toggleClass('active');
-                $('#goTop').toggleClass('active');
+    <!-- Bootstrap Bundle with Popper - Latest Version 5.3 (No jQuery required) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+
+    <!-- Sidebar Toggle Script (Vanilla JS - No jQuery) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const sidebarCollapse = document.getElementById('sidebarCollapse');
+            const sidebar = document.getElementById('sidebar');
+            const footer = document.querySelector('.footer');
+            const goTopButton = document.getElementById('goTop');
+
+            sidebarCollapse.addEventListener('click', function() {
+                sidebar.classList.toggle('active');
+                footer.classList.toggle('active');
+                goTopButton.classList.toggle('active');
             });
         });
     </script>
+
+    <!-- Markdown and Syntax Highlighting -->
     <script src="../js/markdown-it.min.js"></script>
     <script src="../js/highlight.pack.js"></script>
     <script defer src="../js/load_content.js"></script>
-    
+
+    <!-- Scroll to Top Functionality (Vanilla JS) -->
     <script>
-    //Get the button
-    var mybutton = document.getElementById("goTop");
+        // Get the button
+        const goTopButton = document.getElementById("goTop");
 
-    // When the user scrolls down 300px from the top of the document, show the button
-    window.onscroll = function() {scrollFunction()};
+        // When the user scrolls down 300px from the top of the document, show the button
+        window.addEventListener('scroll', function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                goTopButton.style.display = "block";
+            } else {
+                goTopButton.style.display = "none";
+            }
+        });
 
-    function scrollFunction() {
-    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
-        mybutton.style.display = "block";
-    } else {
-        mybutton.style.display = "none";
-    }
-    }
-
-    // When the user clicks on the button, scroll to the top of the document
-    function scrollToTop(scrollDuration) {
-    var scrollStep = -window.scrollY / (scrollDuration / 15),
-        scrollInterval = setInterval(function(){
-        if ( window.scrollY != 0 ) {
-            window.scrollBy( 0, scrollStep );
+        // When the user clicks on the button, scroll to the top of the document
+        function scrollToTop(scrollDuration) {
+            const scrollStep = -window.scrollY / (scrollDuration / 15);
+            const scrollInterval = setInterval(function() {
+                if (window.scrollY !== 0) {
+                    window.scrollBy(0, scrollStep);
+                } else {
+                    clearInterval(scrollInterval);
+                }
+            }, 15);
         }
-        else clearInterval(scrollInterval); 
-    },15);
-}
+
+        // Add click event listener
+        goTopButton.addEventListener('click', function() {
+            scrollToTop(500);
+        });
     </script>
 
 
